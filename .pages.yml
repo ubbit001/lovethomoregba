@@ -1,0 +1,25 @@
+media:
+  input: images
+  output: images
+  rename: safe
+  extensions: [jpg, jpeg, png, webp]
+content:
+  - name: photos
+    label: Add photos
+    type: file
+    path: photos.json
+    fields:
+      - name: items
+        label: Photos
+        type: object
+        list: true
+        fields:
+          - { name: photo, label: Photo, type: image, required: true }
+          - { name: collection, label: Collection name, type: string, required: true }
+          - { name: caption, label: Photo title, type: string, required: true }
+          - { name: description, label: Description, type: text }
+          - { name: home, label: Show on home page, type: boolean }
+  - name: site
+    label: Full site file (advanced)
+    type: file
+    path: content.json

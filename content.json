@@ -1,0 +1,277 @@
+{
+ "site": {
+  "name": "Loveth Omoregba",
+  "domain": "lovethomoregba.com",
+  "tagline": "Seeing what *we walk* past.",
+  "intro": "Photographs and stories about the small, overlooked details of life: the people, places and quiet moments most of us miss. Each collection pairs images with the story behind them, so you can look slowly and notice more.",
+  "email": "hello@lovethomoregba.com",
+  "instagram": "https://instagram.com/lovethomoregba",
+  "formAction": "",
+  "aboutLead": "I tell stories through ordinary pictures.",
+  "about": [
+   "I am a visual storyteller who photographs the details most people walk past: the people who do quiet work, the places that change with the light, and the rooms that hold a life in progress.",
+   "My work sits between photography and writing. A picture shows what was in front of the camera; the story beside it explains why it mattered, who was there, and what I noticed that others might miss.",
+   "I work slowly and mostly without staging. I prefer natural light, ordinary locations and moments that are allowed to unfold, because that is where the unnoticed details live.",
+   "This website is a growing archive. Collections gather related photographs, stories give them context, and the exhibitions and publications page records where the work has travelled.",
+   "If you would like to collaborate, commission work, feature a story or simply talk about a photograph, I would love to hear from you."
+  ],
+  "theme": "verdigris",
+  "kicker": "Visual stories · Art · Culture",
+  "newsletterAction": "",
+  "newsletterText": "Get a note when a new collection or story is published.",
+  "themesTitle": "What I *look for*",
+  "portfolioIntro": "Collections of photographs, each one a long look at a person, a place or a moment most of us walk past.",
+  "exhibitionsIntro": "Exhibitions, features and publications. This list grows as the work travels."
+ },
+ "hero": {
+  "fit": "cover"
+ },
+ "home": {
+  "sections": [
+   "intro",
+   "collections",
+   "latest",
+   "stories",
+   "exhibitions",
+   "manifesto",
+   "newsletter",
+   "cta"
+  ],
+  "light": [
+   "collections",
+   "exhibitions"
+  ],
+  "alt": [
+   "latest",
+   "newsletter"
+  ]
+ },
+ "collections": [
+  {
+   "slug": "the-overlooked",
+   "title": "The Overlooked",
+   "year": "2026",
+   "cover": "hands",
+   "description": "A quiet study of the people, rooms and routines that hold daily life together and rarely get noticed.",
+   "photos": [
+    {
+     "img": "hands",
+     "caption": "The hands that keep the floor",
+     "hero": true,
+     "focus": "50% 6%",
+     "note": "A cleaner works along a carpeted corridor with a backpack vacuum. The picture is about the rhythm of the work: steady lines, practised movements, and a job that is only noticed when it is skipped."
+    },
+    {
+     "img": "room",
+     "caption": "A room, mid-sentence",
+     "hero": true,
+     "focus": "50% 55%",
+     "note": "A small room caught in the middle of a move: an open suitcase, clothes stacked on the bed, a bedside table crowded with daily essentials, and soft light coming through a half-raised blind. Nothing is arranged for the camera. The disorder is the portrait."
+    }
+   ],
+   "location": "",
+   "story": [
+    "This collection begins with a simple question: what do we stop seeing because it is always there? The corridor that is clean every morning, the room in the middle of a move, the work that only shows when it is left undone.",
+    "Each photograph was made slowly and without staging. I wanted the person, the light and the surroundings to speak for themselves, with as little interruption as possible.",
+    "Over time the collection will grow to include more people, more rooms and more of the small details that give ordinary life its shape. Every image carries a note about what drew me to it and what I hope you will notice."
+   ]
+  },
+  {
+   "slug": "two-lights",
+   "title": "Two Lights",
+   "year": "2026",
+   "cover": "tower",
+   "description": "The same corners of the city at two different hours, shown side by side.",
+   "photos": [
+    {
+     "img": "tower",
+     "caption": "One tower, two hours",
+     "hero": true,
+     "focus": "50% 45%",
+     "note": "A clock tower photographed in the afternoon and again at dusk. By day the carved stone and the sky dominate; by evening the clock face and lit windows take over, and a small white car parked in the foreground becomes part of the scene."
+    },
+    {
+     "img": "corner",
+     "caption": "The corner after dark",
+     "hero": true,
+     "focus": "50% 50%",
+     "note": "A street corner outside an ornate arched building, first in daylight with a black taxi crossing the junction, then at night when the road is nearly empty and the streetlights flare across the lens."
+    }
+   ],
+   "location": "",
+   "story": [
+    "A street is never one place. In the afternoon it belongs to errands, taxis and shopfronts. After dark the same stone, glass and brick feels quieter, more theatrical and slightly unfamiliar.",
+    "For this collection I return to a spot at two hours of the day and photograph it from the same position. Placing the frames together shows what changes, and what quietly stays the same.",
+    "Look for the windows, the signs, the reflections and the people who appear in one frame and vanish from the other."
+   ]
+  }
+ ],
+ "exhibitions": [
+  {
+   "year": "2026",
+   "kind": "Exhibition",
+   "title": "Your exhibition title",
+   "place": "Venue, city",
+   "link": ""
+  },
+  {
+   "year": "2026",
+   "kind": "Publication",
+   "title": "Your publication or feature title",
+   "place": "Publication name",
+   "link": ""
+  }
+ ],
+ "stories": [
+  {
+   "slug": "the-hands-that-keep-the-floor",
+   "title": "The Hands That Keep the Floor",
+   "category": "People",
+   "date": "2026",
+   "cover": "hands",
+   "excerpt": "Nobody notices clean floors. That is exactly the point.",
+   "body": [
+    "Every morning the corridor is spotless and nobody wonders how.",
+    "He moves slowly, in straight lines, the way you do when the work is only seen if it is done badly. A backpack vacuum, a single glove, an earpiece for a world that is somewhere else.",
+    "This photograph is for the people whose effort is measured by how invisible it is."
+   ],
+   "featured": true,
+   "more": []
+  },
+  {
+   "slug": "one-tower-two-hours",
+   "title": "One Tower, Two Hours",
+   "category": "Art & Culture",
+   "date": "2026",
+   "cover": "tower",
+   "excerpt": "The same building, a few hours apart, almost two different places.",
+   "body": [
+    "By day it is sandstone and sky. By evening the clock face glows and the windows turn gold.",
+    "Buildings like this were made to be looked up at. Most of us pass beneath them looking at our phones.",
+    "I came back to the same spot at dusk to see what changed. Mostly, it was me."
+   ],
+   "featured": false,
+   "more": []
+  },
+  {
+   "slug": "a-room-mid-sentence",
+   "title": "A Room, Mid-Sentence",
+   "category": "Places",
+   "date": "2026",
+   "cover": "room",
+   "excerpt": "A room can tell you what a season of life felt like.",
+   "body": [
+    "An open suitcase, a window with the blind half-lifted, a bedside table crowded with small essentials.",
+    "This is not a messy room. It is a room in the middle of something: a move, a journey, a beginning.",
+    "The details people tidy away before they take photographs are often the truest ones."
+   ],
+   "featured": false,
+   "more": []
+  },
+  {
+   "slug": "the-corner-after-dark",
+   "title": "The Corner After Dark",
+   "category": "Art & Culture",
+   "date": "2026",
+   "cover": "corner",
+   "excerpt": "Ornate arches, ordinary errands, and a city that never quite switches off.",
+   "body": [
+    "In daylight the corner belongs to taxis and shopfronts. At night, the arches take over.",
+    "Someone built those windows to be admired. Now they frame the evening commute.",
+    "I like corners like this: a place where grandeur and routine share the pavement."
+   ],
+   "featured": false,
+   "more": []
+  }
+ ],
+ "themes": [
+  {
+   "title": "The overlooked",
+   "text": "People, objects and corners we pass every day without a second look."
+  },
+  {
+   "title": "The unseen work",
+   "text": "The labour and care that keep ordinary life running, rarely photographed, rarely thanked."
+  },
+  {
+   "title": "Places in two lights",
+   "text": "The same street at noon and at midnight. A place changes with the hour, and so do we."
+  },
+  {
+   "title": "Rooms that remember",
+   "text": "Spaces carry the story of whoever lives in them. I photograph what is left behind."
+  }
+ ],
+ "pages": [
+  {
+   "slug": "journal",
+   "title": "Journal",
+   "nav": false,
+   "intro": "Notes, thoughts and behind-the-scenes from the road.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Write your first journal note here.",
+     "img": "",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "text": "",
+     "img": "room",
+     "caption": "Caption"
+    }
+   ]
+  },
+  {
+   "slug": "page-template",
+   "title": "New Page",
+   "nav": false,
+   "intro": "Duplicate this page in content.json (or use + Add pages in editor.html) to create any new page. Set nav to true to show it in the menu.",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "A heading",
+     "img": "",
+     "caption": ""
+    },
+    {
+     "type": "text",
+     "text": "Some text.",
+     "img": "",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "text": "",
+     "img": "tower",
+     "caption": "A caption"
+    },
+    {
+     "type": "quote",
+     "text": "A quote.",
+     "img": "",
+     "caption": ""
+    }
+   ]
+  }
+ ],
+ "images": {
+  "hands": {
+   "file": "hands.jpg",
+   "alt": "A man in black vacuuming a carpeted corridor with a backpack vacuum, in black and white"
+  },
+  "tower": {
+   "file": "tower.jpg",
+   "alt": "A stone clocktower building by day and by night, with a small white car parked in front"
+  },
+  "room": {
+   "file": "room.jpg",
+   "alt": "A small cluttered room, clothes and an open suitcase piled around a bed under a bright window"
+  },
+  "corner": {
+   "file": "corner.jpg",
+   "alt": "A street corner with an ornate arched building by day with a black taxi, and by night"
+  }
+ }
+}

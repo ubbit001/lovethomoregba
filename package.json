@@ -1,0 +1,9 @@
+{
+ "name": "lovethomoregba",
+ "private": true,
+ "scripts": {
+  "build": "node build.js",
+  "dev": "node build.js --watch",
+  "studio": "node studio/server.js"
+ }
+}
